@@ -4,8 +4,8 @@
 # production promotion — do not edit them directly on main without review.
 environment: production
 image:
-  tag: v0.1.1
-  digest: "sha256:b945d62f8d4329e50b7bc6880175738e14840d86936374f8db3ab63028a15f5b"
+  tag: v1.0.2
+  digest: "sha256:6685211d60da13ddf13791683d418ed17d4ca00a698d9a242d8b7167f60bb5b0"
 source:
   repository: mustapha-smail-org/api-gateway
-  commit: "706e78741509484e32aa3f3ce5b018a98e441548"
+  commit: "5d8fb4f436dc2898248f33b54d3f658bdda9afe8"
